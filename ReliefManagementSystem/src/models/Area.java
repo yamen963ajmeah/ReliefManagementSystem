@@ -31,10 +31,10 @@ public class Area {
     public String get_Area_ID(){
         return ID ;
     }
-    public float get_Area_x(){
+    public double get_Area_x(){
         return x;
     }
-    public float get_Area_y(){
+    public double get_Area_y(){
         return y;
     }
 }
